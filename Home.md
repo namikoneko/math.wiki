@@ -1,6 +1,6 @@
 Welcome to the math wiki!
 
-(link)[#hoge]
+(link)[#hoge]  
 [to header1](#header1)
 
 ###header1
