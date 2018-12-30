@@ -1,7 +1,7 @@
 Welcome to the math wiki!
 
 (link)[#hoge]  
-[100へ](#1)
+[100へ](#1００)
 
 ### 1
 ### 2
